@@ -1,0 +1,12 @@
+# Configuration locale de Claude Code (serveur de prévisualisation)
+.claude/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
